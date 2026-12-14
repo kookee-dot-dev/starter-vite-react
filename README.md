@@ -36,7 +36,7 @@ Start](https://github.com/kookee-dot-dev/starter-tanstack-start) or
 
 The header carries a "What's new" badge with the latest changelog entries, and a link to your
 hosted portal when the project has it switched on. The site widget appears once you save its
-settings in the Kookee dashboard (**Site widget → Customize**), with the tabs you chose there.
+settings in the Kookee dashboard (**Site widget → Customize**), with the tabs you chose there. It also shows the surveys you launch on the dashboard's **Surveys** page, as a card above its button.
 
 Under the header floats a pill with the newest announcement. A click opens a dialog with the
 list, and a click on one shows it in full. A visitor can dismiss an announcement from the pill or
@@ -85,7 +85,7 @@ Then add the production domain under **Allowed Origins**, if you have not yet.
 
 The key ships in the JavaScript, so anyone can copy it from your site. With it they can read your
 published content, add reactions, helpful votes and roadmap votes, search the help center, ask the AI assistant
-and send feedback through the widget. It cannot read drafts or change content.
+and send feedback and survey answers through the widget. It cannot read drafts or change content.
 
 Once the **Allowed Origins** list holds an address, the API refuses browsers on other sites with
 `403 ORIGIN_NOT_ALLOWED`; while it is empty, any site can use the key. The list belongs to the
