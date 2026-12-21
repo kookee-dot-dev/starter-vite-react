@@ -43,6 +43,10 @@ list, and a click on one shows it in full. A visitor can dismiss an announcement
 the list, and the browser remembers it. The dialog is the starter's own, in
 `src/components/announcements.tsx`, styled in `src/site.css`.
 
+A form that you add to a post, a changelog entry, a help article or a page with the **Form**
+block of the Kookee editor shows in its place, and visitors send it from there. The answers come
+to the form's **Submissions** tab in Kookee.
+
 ## Quick start
 
 1. In [Kookee](https://kookee.dev), create a project (or open one), go to **API keys** and press

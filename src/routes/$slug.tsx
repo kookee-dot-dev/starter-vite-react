@@ -1,8 +1,10 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { usePage } from '@kookee/react';
 import { EntryContent } from '@kookee/react/entry';
+import { EntryForms } from '@kookee/react/forms';
 import { DetailSkeleton } from '../components/detail-skeleton';
 import { LoadError, NotFound } from '../components/not-found';
+import { API_KEY } from '../lib/env';
 import { getPath } from '../lib/paths';
 import { PageTitle } from '../lib/project';
 import { isNotFound, validSlug } from '../lib/slug';
@@ -26,7 +28,9 @@ function KookeePage() {
       <PageTitle title={page.metaTitle || page.title} />
       <article className="site-article">
         <h1 className="site-title">{page.title}</h1>
-        <EntryContent entry={page} className="kookee-typography" />
+        <EntryForms config={API_KEY ? { apiKey: API_KEY } : null} locale={page.locale}>
+          <EntryContent entry={page} className="kookee-typography" />
+        </EntryForms>
       </article>
     </div>
   );

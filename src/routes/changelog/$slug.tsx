@@ -2,6 +2,7 @@ import { createFileRoute } from '@tanstack/react-router';
 import { useChangelogEntry } from '@kookee/react';
 import { ChangelogArticle } from '@kookee/react/changelog';
 import { Reactions } from '@kookee/react/entry/client';
+import { EntryForms } from '@kookee/react/forms';
 import { DetailSkeleton } from '../../components/detail-skeleton';
 import { LoadError, NotFound } from '../../components/not-found';
 import { API_KEY } from '../../lib/env';
@@ -27,7 +28,9 @@ function ChangelogEntryPage() {
     <div className="site-container site-narrow">
       <PageTitle title={entry.metaTitle || entry.title} />
       <article className="site-article">
-        <ChangelogArticle entry={entry} showLink />
+        <EntryForms config={API_KEY ? { apiKey: API_KEY } : null} locale={entry.locale}>
+          <ChangelogArticle entry={entry} showLink />
+        </EntryForms>
         <Reactions entryId={entry.id} reactions={entry.reactions} config={API_KEY ? { apiKey: API_KEY } : null} />
       </article>
     </div>

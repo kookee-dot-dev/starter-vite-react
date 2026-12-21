@@ -1,6 +1,7 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { useHelpArticle, useHelpArticles } from '@kookee/react';
 import { TrackedTableOfContents } from '@kookee/react/entry/client';
+import { EntryForms } from '@kookee/react/forms';
 import { HelpArticle, HelpArticleNav, HelpBreadcrumbs } from '@kookee/react/help';
 import { HelpfulVote } from '@kookee/react/help/client';
 import { DetailSkeleton } from '../../../components/detail-skeleton';
@@ -44,7 +45,9 @@ function HelpArticleView({ category, slug }: { category: string; slug: string })
           article={article}
           renderLink={renderLink}
         />
-        <HelpArticle article={article} />
+        <EntryForms config={API_KEY ? { apiKey: API_KEY } : null} locale={article.locale}>
+          <HelpArticle article={article} />
+        </EntryForms>
         <HelpfulVote entryId={article.id} reactions={article.reactions} config={API_KEY ? { apiKey: API_KEY } : null} />
       </article>
       <aside className="site-aside">
