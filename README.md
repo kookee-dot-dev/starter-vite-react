@@ -47,6 +47,9 @@ A form that you add to a post, a changelog entry, a help article or a page with 
 block of the Kookee editor shows in its place, and visitors send it from there. The answers come
 to the form's **Submissions** tab in Kookee.
 
+A poll that you add with the **Poll** block shows in its place too. Readers vote there and see the
+results that you chose to show them. The answers come to the poll's page under **Surveys** in Kookee.
+
 ## Quick start
 
 1. In [Kookee](https://kookee.dev), create a project (or open one), go to **API keys** and press
